@@ -1,6 +1,6 @@
 {
   "name": "@plugjs/expect5",
-  "version": "0.7.19",
+  "version": "0.7.20",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -27,13 +27,13 @@
     "node": ">=22.16.0"
   },
   "dependencies": {
-    "@plugjs/tsrun": "^0.8.3"
+    "@plugjs/tsrun": "^0.8.4"
   },
   "devDependencies": {
     "chai": "^6.3.0"
   },
   "peerDependencies": {
-    "@plugjs/plug": "0.7.19"
+    "@plugjs/plug": "0.7.20"
   },
   "files": [
     "*.md",
