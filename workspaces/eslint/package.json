@@ -1,6 +1,6 @@
 {
   "name": "@plugjs/eslint",
-  "version": "0.7.22",
+  "version": "0.7.23",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -23,7 +23,7 @@
     "eslint": "^10.17.0"
   },
   "peerDependencies": {
-    "@plugjs/plug": "0.7.22"
+    "@plugjs/plug": "0.7.23"
   },
   "files": [
     "*.md",
