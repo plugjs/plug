@@ -271,7 +271,7 @@ export async function coverageReport(
       }
 
       /* Namespace syntax is skipped, but non-ambient bodies execute */
-      if (isTSModuleDeclaration(node)) {
+      if (isTSModuleDeclaration(node) && node.body) {
         setCodeCoverage(node, COVERAGE_SKIPPED, true)
         if (node.declare || node.kind === 'global' || node.id.type === 'StringLiteral') return
         return visitNode(node.body, depth + 1)
