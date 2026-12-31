@@ -1,6 +1,6 @@
 {
   "name": "@plugjs/cov8",
-  "version": "0.7.24",
+  "version": "0.7.25",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -25,12 +25,12 @@
   "dependencies": {
     "@babel/parser": "^8.1.9",
     "@babel/types": "^8.1.8",
-    "@plugjs/cov8-html": "^0.2.24",
-    "@plugjs/tsrun": "^0.8.7",
+    "@plugjs/cov8-html": "^0.2.25",
+    "@plugjs/tsrun": "^0.8.8",
     "source-map": "^0.8.0"
   },
   "peerDependencies": {
-    "@plugjs/plug": "0.7.24"
+    "@plugjs/plug": "0.7.25"
   },
   "files": [
     "*.md",
